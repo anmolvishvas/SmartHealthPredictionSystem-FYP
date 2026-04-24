@@ -42,24 +42,6 @@ The system was recognised with **1st Class Honours** at Middlesex University, Ma
 
 ---
 
-## 📁 Project Structure
-
-```
-SmartHealthPredictionSystem-FYP/
-│
-├── smartHealthPredictionSystem/   # Core application
-│   ├── app.py                     # Main application entry point
-│   ├── model/                     # Trained ML models
-│   ├── static/                    # CSS, JS assets
-│   └── templates/                 # HTML templates
-│
-├── Testing/                       # Model testing & validation
-│
-└── README.md
-```
-
----
-
 ## 🚀 Getting Started
 
 ### Prerequisites
